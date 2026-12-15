@@ -1,8 +1,9 @@
 const BUSINESS = {
   name: "Mochi Mochi",
-  // Nota mía: este número va en formato internacional y sin el signo +.
-  // Ejemplo México: 525512345678
-  whatsappNumber: "525586793522",
+  // Vacío a propósito: el repo es público. Sin número, WhatsApp abre el pedido ya escrito
+  // y deja elegir a quién mandarlo. Para un negocio real va en formato internacional, sin el
+  // signo + (52 y los 10 dígitos en México).
+  whatsappNumber: "",
   currency: "MXN"
 };
 
@@ -17,7 +18,7 @@ const products = [
     category: "Banderillas",
     price: 35,
     description: "Banderilla doradita con queso, salchicha o combinada. La cobertura se elige al momento.",
-    image: "https://images.unsplash.com/photo-1614088685112-5a9e1e6b8d9a?auto=format&fit=crop&w=900&q=80",
+    image: "https://images.unsplash.com/photo-1699412950148-395fdfa58faa?auto=format&fit=crop&w=900&q=80",
     optionLabel: "Cobertura",
     options: ["Natural", "Cheetos Flaming Hot", "Maruchan", "Panko", "Doritos Nacho", "Papa"],
     tags: ["Coreana", "Queso", "Salchicha"],
