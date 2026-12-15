@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import re
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlparse
@@ -84,6 +85,9 @@ def main() -> None:
         errors.append(f"Missing local assets: {missing_files}")
     if missing_safety:
         errors.append(f"Missing sales safety contracts: {missing_safety}")
+
+    if re.findall(r"whatsappNumber\s*:\s*([^,\n]*)", app_js) != ['""']:
+        errors.append("whatsappNumber must stay empty: this repository is public")
 
     xlsx_scripts = [url for url in parser.external_scripts if "xlsx" in url.lower()]
     if xlsx_scripts and not all("xlsx@0.18.5" in url for url in xlsx_scripts):

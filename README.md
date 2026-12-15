@@ -29,7 +29,7 @@ The project provides a product menu, WhatsApp order preparation, and a browser-l
 ## How to Run the Project
 
 1. Clone or download this repository.
-2. Open `app.js` and update the business information and product catalog when needed.
+2. Open `app.js` and update the business information and product catalog when needed. `whatsappNumber` is empty on purpose, so WhatsApp asks who should receive the order; set it only in a private copy.
 3. Open `index.html` in your browser.
 
 No package manager, build command, or framework installation is required.
